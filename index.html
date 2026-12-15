@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Последний комментарий · ML-DSA-65</title>
+<link rel="stylesheet" href="quantum.css">
+</head>
+<body>
+<main id="deck" data-phase="locked" data-machine="vault">
+  <header>
+    <div class="brand"><i></i><span>ANDROMAN.PRO</span><b>/</b><span data-i="lab">Лаборатория</span></div>
+    <button id="language" type="button">EN</button>
+  </header>
+  <div class="bench">
+    <div class="lead">
+      <div class="standard">ML-DSA-65 <span>·</span> FIPS 204</div>
+      <h1 data-i="title">Последний комментарий</h1>
+    </div>
+    <div class="stage">
+      <canvas id="machine" aria-hidden="true"></canvas>
+      <div id="fallback" hidden></div>
+      <div id="result"><div id="word"></div><div id="seal"></div></div>
+      <div class="machine-caption"><span id="machineName"></span><span id="status" role="status"></span></div>
+    </div>
+    <div class="controls">
+      <div class="sizes"><div><span data-i="payload">Сообщение</span><strong>13 <small data-i="bytes">байт</small></strong></div><div><span data-i="proof">Подпись</span><strong>3 309 <small data-i="bytes">байт</small></strong></div></div>
+      <section id="challenge"></section>
+      <section id="opened" hidden>
+        <div id="verdict" aria-live="polite"></div>
+        <div id="actions"><button id="change" type="button"></button><button id="again" type="button">↺</button></div>
+      </section>
+      <a id="chat" target="_blank" rel="noopener noreferrer" hidden></a>
+    </div>
+  </div>
+  <nav id="switcher" aria-label="Установки"></nav>
+  <details id="protocol">
+    <summary data-i="inside">Что под капотом</summary>
+    <div class="info">
+      <section><h2 data-i="signed">Подпись</h2><p data-i="explain"></p><div id="byte" class="hex"></div><button id="download" data-i="get">Скачать пример</button></section>
+      <section><h2 data-i="kemTitle">Обмен ключами</h2><p data-i="kemText"></p><button id="exchange" data-i="try"></button><output id="cipher" aria-live="polite"></output></section>
+    </div>
+  </details>
+</main>
+<script type="module" src="quantum.js"></script>
+</body></html>
